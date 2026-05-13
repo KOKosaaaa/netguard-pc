@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.pytest_cache/
+.ruff_cache/
+
+# venv
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+dist-*/
+*.manifest
+*.spec.bak
+
+# Bundled binary (downloaded from GitHub release)
+bin/sing-box.exe
+bin/wintun.dll
+bin/.version
+
+# Runtime
+.runtime/
+.test-sub-url.txt
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
